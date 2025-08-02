@@ -1,0 +1,383 @@
+
+
+html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>म्यूचुअल फंड और बीमा ज्ञान ऐप</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .gradient-mf { background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); }
+        .gradient-ins { background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%); }
+        .gradient-news { background: linear-gradient(135deg, #059669 0%, #047857 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <span class="text-white font-bold">★</span>
+                    </div>
+                    <h1 class="text-xl font-bold text-gray-800">निवेश सलाहकार</h1>
+                </div>
+                
+                <nav class="flex space-x-2">
+                    <button onclick="showTab('home')" class="tab-btn px-4 py-2 rounded-lg bg-blue-600 text-white font-medium">होम</button>
+                    <button onclick="showTab('mutual-funds')" class="tab-btn px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 font-medium">म्यूचुअल फंड</button>
+                    <button onclick="showTab('insurance')" class="tab-btn px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 font-medium">बीमा</button>
+                    <button onclick="showTab('news')" class="tab-btn px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 font-medium">समाचार</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        
+        <!-- Home Tab -->
+        <div id="home" class="tab-content active">
+            <!-- Hero Section -->
+            <div class="gradient-bg rounded-2xl p-8 text-white mb-8">
+                <h1 class="text-3xl font-bold mb-4">निवेश और बीमा की संपूर्ण जानकारी</h1>
+                <p class="text-lg opacity-90 mb-6">म्यूचुअल फंड और बीमा के बारे में सब कुछ सीखें और बेहतर financial decisions लें</p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <div class="w-8 h-8 mb-2">📊</div>
+                        <h3 class="font-semibold">म्यूचुअल फंड</h3>
+                        <p class="text-sm opacity-80">निवेश की जानकारी</p>
+                    </div>
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <div class="w-8 h-8 mb-2">🛡️</div>
+                        <h3 class="font-semibold">बीमा</h3>
+                        <p class="text-sm opacity-80">सुरक्षा की जानकारी</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-lg p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-green-800">आज का बाजार</h3>
+                            <p class="text-2xl font-bold text-green-700">+2.3%</p>
+                        </div>
+                        <div class="text-green-600 text-3xl">📈</div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-blue-800">SIP निवेशक</h3>
+                            <p class="text-2xl font-bold text-blue-700">3.8 करोड़</p>
+                        </div>
+                        <div class="text-blue-600 text-3xl">👥</div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-lg p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-purple-800">बीमा कवरेज</h3>
+                            <p class="text-2xl font-bold text-purple-700">₹50 लाख</p>
+                        </div>
+                        <div class="text-purple-600 text-3xl">🛡️</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest News -->
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">ताजा समाचार</h2>
+                <div class="grid gap-4">
+                    <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">Mutual Funds</span>
+                            <span class="text-xs text-gray-500">2 अगस्त 2025</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">SEBI ने म्यूचुअल फंड नियमों में किया बदलाव</h4>
+                        <p class="text-gray-600 text-sm">निवेशकों के हित में नए guidelines जारी किए गए हैं।</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="px-2 py-1 rounded-full text-xs font-medium bg-purple-100 text-purple-800">Insurance</span>
+                            <span class="text-xs text-gray-500">1 अगस्त 2025</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Health Insurance Premium में वृद्धि</h4>
+                        <p class="text-gray-600 text-sm">IRDAI ने health insurance premium rates की समीक्षा की है।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mutual Funds Tab -->
+        <div id="mutual-funds" class="tab-content">
+            <div class="gradient-mf rounded-2xl p-8 text-white mb-8">
+                <h1 class="text-3xl font-bold mb-4">म्यूचुअल फंड की जानकारी</h1>
+                <p class="text-lg opacity-90">म्यूचुअल फंड के बारे में सब कुछ सीखें और अपना portfolio बनाएं</p>
+            </div>
+
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">बुनियादी जानकारी</h2>
+                <div class="grid gap-6">
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">म्यूचुअल फंड क्या है?</h3>
+                        <p class="text-gray-600 mb-4">म्यूचुअल फंड एक निवेश का साधन है जहाँ कई निवेशकों का पैसा एक साथ जमा करके विभिन्न securities में निवेश किया जाता है। यह professional fund managers द्वारा manage किया जाता है।</p>
+                        <p class="text-gray-700">म्यूचुअल फंड में आपका पैसा stocks, bonds, और अन्य securities में diversify होता है, जिससे risk कम हो जाता है।</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">SIP क्या है?</h3>
+                        <p class="text-gray-600 mb-4">SIP (Systematic Investment Plan) एक तरीका है जिससे आप हर महीने एक निश्चित राशि म्यूचुअल फंड में निवेश कर सकते हैं।</p>
+                        <p class="text-gray-700">SIP से आप छोटी राशि से शुरुआत कर सकते हैं और rupee cost averaging का फायदा उठा सकते हैं।</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">NAV क्या है?</h3>
+                        <p class="text-gray-600 mb-4">NAV (Net Asset Value) म्यूचुअल फंड की एक unit का मूल्य है। यह daily calculate होता है।</p>
+                        <p class="text-gray-700">NAV = (Total Assets - Total Liabilities) / Total Number of Units</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">म्यूचुअल फंड के प्रकार</h2>
+                <div class="grid gap-6">
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Equity Funds</h3>
+                        <p class="text-gray-600 mb-4">ये funds मुख्यतः stocks में निवेश करते हैं। Long term में अच्छा returns देते हैं लेकिन risk भी ज्यादा होता है।</p>
+                        <div class="grid grid-cols-3 gap-4 mt-4">
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Risk Level</p>
+                                <p class="font-semibold text-gray-800">High</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Expected Returns</p>
+                                <p class="font-semibold text-gray-800">High</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Investment Period</p>
+                                <p class="font-semibold text-gray-800">5+ years</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Debt Funds</h3>
+                        <p class="text-gray-600 mb-4">ये funds bonds और fixed income securities में निवेश करते हैं। कम risk, stable returns।</p>
+                        <div class="grid grid-cols-3 gap-4 mt-4">
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Risk Level</p>
+                                <p class="font-semibold text-gray-800">Low to Medium</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Expected Returns</p>
+                                <p class="font-semibold text-gray-800">Medium</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Investment Period</p>
+                                <p class="font-semibold text-gray-800">1-3 years</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Hybrid Funds</h3>
+                        <p class="text-gray-600 mb-4">ये funds equity और debt दोनों में निवेश करते हैं। Balanced risk और returns।</p>
+                        <div class="grid grid-cols-3 gap-4 mt-4">
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Risk Level</p>
+                                <p class="font-semibold text-gray-800">Medium</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Expected Returns</p>
+                                <p class="font-semibold text-gray-800">Medium to High</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500">Investment Period</p>
+                                <p class="font-semibold text-gray-800">3-5 years</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Insurance Tab -->
+        <div id="insurance" class="tab-content">
+            <div class="gradient-ins rounded-2xl p-8 text-white mb-8">
+                <h1 class="text-3xl font-bold mb-4">बीमा की जानकारी</h1>
+                <p class="text-lg opacity-90">विभिन्न प्रकार के बीमा के बारे में जानें और अपनी सुरक्षा करें</p>
+            </div>
+
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">बुनियादी जानकारी</h2>
+                <div class="grid gap-6">
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">बीमा क्या है?</h3>
+                        <p class="text-gray-600 mb-4">बीमा एक financial protection है जो आपको और आपके परिवार को unexpected events से होने वाले financial loss से बचाता है।</p>
+                        <p class="text-gray-700">बीमा में आप premium pay करते हैं और बदले में insurance company आपको coverage देती है।</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Term Insurance</h3>
+                        <p class="text-gray-600 mb-4">Term Insurance सबसे सरल और सस्ता life insurance है। यह केवल death benefit देता है।</p>
+                        <p class="text-gray-700">कम premium में ज्यादा coverage मिलता है। सबसे important insurance है।</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Health Insurance</h3>
+                        <p class="text-gray-600 mb-4">Health Insurance medical expenses को cover करता है। आजकल के महंगे medical treatment के लिए जरूरी है।</p>
+                        <p class="text-gray-700">Cashless treatment, pre और post hospitalization का coverage मिलता है।</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">बीमा के प्रकार</h2>
+                <div class="grid gap-6">
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Life Insurance</h3>
+                        <p class="text-gray-600 mb-4">आपकी मृत्यु के बाद आपके परिवार को financial support देता है।</p>
+                        <div class="grid grid-cols-2 gap-4 mt-4">
+                            <div class="text-center bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-500">Coverage</p>
+                                <p class="font-semibold text-gray-800">1 करोड़ तक</p>
+                            </div>
+                            <div class="text-center bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-500">Premium</p>
+                                <p class="font-semibold text-gray-800">₹500/month से शुरू</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Health Insurance</h3>
+                        <p class="text-gray-600 mb-4">Medical emergencies के लिए coverage देता है।</p>
+                        <div class="grid grid-cols-2 gap-4 mt-4">
+                            <div class="text-center bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-500">Coverage</p>
+                                <p class="font-semibold text-gray-800">₹5 लाख से ₹1 करोड़</p>
+                            </div>
+                            <div class="text-center bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-500">Premium</p>
+                                <p class="font-semibold text-gray-800">₹5000/year से शुरू</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Motor Insurance</h3>
+                        <p class="text-gray-600 mb-4">आपके vehicle के लिए mandatory insurance।</p>
+                        <div class="grid grid-cols-2 gap-4 mt-4">
+                            <div class="text-center bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-500">Coverage</p>
+                                <p class="font-semibold text-gray-800">Third party + Own damage</p>
+                            </div>
+                            <div class="text-center bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-500">Premium</p>
+                                <p class="font-semibold text-gray-800">Vehicle value के अनुसार</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- News Tab -->
+        <div id="news" class="tab-content">
+            <div class="gradient-news rounded-2xl p-8 text-white mb-8">
+                <h1 class="text-3xl font-bold mb-4">ताजा समाचार</h1>
+                <p class="text-lg opacity-90">निवेश और बीमा से जुड़ी latest updates और news</p>
+            </div>
+
+            <div class="grid gap-6">
+                <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">Mutual Funds</span>
+                        <span class="text-xs text-gray-500">2 अगस्त 2025</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-800 mb-2">SEBI ने म्यूचुअल फंड नियमों में किया बदलाव</h4>
+                    <p class="text-gray-600 text-sm">निवेशकों के हित में नए guidelines जारी किए गए हैं। यह नए नियम mutual fund industry में transparency बढ़ाएंगे।</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-purple-100 text-purple-800">Insurance</span>
+                        <span class="text-xs text-gray-500">1 अगस्त 2025</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-800 mb-2">Health Insurance Premium में वृद्धि</h4>
+                    <p class="text-gray-600 text-sm">IRDAI ने health insurance premium rates की समीक्षा की है। Medical inflation के कारण premium में 8-12% की वृद्धि हो सकती है।</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">Mutual Funds</span>
+                        <span class="text-xs text-gray-500">31 जुलाई 2025</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-800 mb-2">SIP निवेश में रिकॉर्ड वृद्धि</h4>
+                    <p class="text-gray-600 text-sm">जुलाई 2025 में SIP inflows ने नया रिकॉर्ड बनाया है। ₹16,000 करोड़ का monthly SIP flow दर्ज किया गया।</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-purple-100 text-purple-800">Insurance</span>
+                        <span class="text-xs text-gray-500">30 जुलाई 2025</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-800 mb-2">नया Motor Insurance Rule</h4>
+                    <p class="text-gray-600 text-sm">सरकार ने motor insurance के लिए नए rules लागू किए हैं। अब online insurance purchase में और भी सुविधा मिलेगी।</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="text-lg font-semibold mb-2">निवेश सलाहकार</h3>
+            <p class="text-gray-400">आपके financial future के लिए सही guidance</p>
+            <p class="text-gray-400 mt-2">© 2025 सभी अधिकार सुरक्षित</p>
+        </div>
+    </footer>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tabs
+            const allTabs = document.querySelectorAll('.tab-content');
+            allTabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected tab
+            document.getElementById(tabName).classList.add('active');
+            
+            // Update button styles
+            const allButtons = document.querySelectorAll('.tab-btn');
+            allButtons.forEach(btn => {
+                btn.className = 'tab-btn px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 font-medium';
+            });
+            
+            // Highlight active button
+            event.target.className = 'tab-btn px-4 py-2 rounded-lg bg-blue-600 text-white font-medium';
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
